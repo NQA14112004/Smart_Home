@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DashboardView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\DashboardView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\RFIDCardsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\RFIDCardsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\UsersView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\UsersView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DeviceControlView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\DeviceControlView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AccessLogsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\AccessLogsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AlertsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\View\\AlertsView.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Smart_Home\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RFIDCardsView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\RFIDCardsView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\RFIDCardsView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\RFIDCardsView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\RFIDCardsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:12.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\UsersView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\UsersView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\UsersView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\UsersView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:11.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DashboardView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\DashboardView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DashboardView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\DashboardView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:07.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeviceControlView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DeviceControlView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\DeviceControlView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\DeviceControlView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\DeviceControlView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:06.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccessLogsView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AccessLogsView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\AccessLogsView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AccessLogsView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\AccessLogsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:05.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlertsView.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AlertsView.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\View\\AlertsView.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\View\\AlertsView.xaml",
+              "RelativeToolTip": "Smart_Home\\View\\AlertsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T13:35:03.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Smart_Home\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml",
+              "RelativeToolTip": "Smart_Home\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-02T17:36:58.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Smart_Home\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\AMDMIN\\source\\repos\\Smart_Home\\Smart_Home\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Smart_Home\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:36:57.328Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
